@@ -2,7 +2,7 @@
 
 A complete e-commerce web app built as a college project.
 
-**🔗 Live demo:** https://YOUR-VERCEL-LINK.vercel.app  
+**🔗 Live demo:** https://kartly-shopping.vercel.app  
 **Demo login:** click **"Try Demo Account"** on the login box (no sign-up needed).
 
 > ⏳ The backend runs on a free server that sleeps when idle. The first load can take 30–60 seconds — the page loads by itself after that.
